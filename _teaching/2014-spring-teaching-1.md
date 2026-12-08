@@ -1,5 +1,5 @@
 ---
-title: "ORF307 : Optimization"
+title: "ORF307: Optimization"
 collection: teaching
 type: "Undergraduate course"
 #permalink: /teaching/2014-spring-teaching-1
